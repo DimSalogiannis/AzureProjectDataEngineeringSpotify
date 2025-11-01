@@ -1,0 +1,9 @@
+{
+	"name": "df-azureSpotproject",
+	"location": "swedencentral",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d9009850-d6d2-4e16-93d9-e17fcd23916a",
+		"tenantId": "f251f123-c9ce-448e-9277-34bb285911d9"
+	}
+}
